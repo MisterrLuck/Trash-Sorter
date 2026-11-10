@@ -1,6 +1,6 @@
 # Trash Sorter
 
-currently I haven't uploaded the models or the dataset yet.
+I haven't tested any of the programs and did minor editing so they may not work atm
 
 The video_guess.py doesn't work well as it is always guessing.
 

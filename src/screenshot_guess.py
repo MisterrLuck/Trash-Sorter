@@ -18,8 +18,8 @@ cam = enumerate_cameras()[0]
 # if path != target_path:
 #     os.chdir(target_path)
 
-ip = "192.168.0.139"
-port = 8000
+ip = ""
+port = "input a number here"
 
 sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 sock.connect((ip, port))
@@ -82,7 +82,7 @@ def zoomAt(img, zoom=1, coord=None):
 print("start client")
 CLIENT = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
-    api_key="kwwYXMwk8C9bDxagt554"
+    api_key=""
 )
 print("end client")
 

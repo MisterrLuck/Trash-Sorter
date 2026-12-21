@@ -87,7 +87,7 @@ def zoomAt(img, zoom=1, coord=None):
 print("start client")
 CLIENT = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
-    api_key="kwwYXMwk8C9bDxagt554"
+    api_key=""
 )
 print("end client")
 
